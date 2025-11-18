@@ -16,28 +16,24 @@ nav_order: 6
    <p></p>
 
 
-## Ärztliche Rolle in der Exekutive
+## Die Rolle des ÖGD in der Exekutive
 
-Für die meisten Ärztinnen und Ärzte, die beginnen in einer Behörde im
-ÖGD zu arbeiten, ist die Auseinandersetzung mit Rechtsnormen oder den
-Begriffen Gesetz, Verordnung oder Verwaltungsakt neu und ungewohnt. Bei
-näherer Befassung mit diesem Thema empfinden es jedoch die meisten als
-spannend und faszinierend. Schnell wird deutlich, wie unerlässlich ein
-gutes Basiswissen in diesem Bereich für die Aufgabenerfüllung im ÖGD
-ist.
+Eine Reihe von Gesetzen und Verordnungen bilden den gesetzlichen Rahmen für alle Tätigkeiten und Aktivitäten im Öffentlichen Gesundheitsdienst in Deutschland. Die Regelungen ergeben sich sowohl aus Vorschriften auf Landesebene als auch durch Bundesgesetze, EU-Recht und internationale Abkommen. Rechtsnormen sind die einzelnen gesetzlichen Regelungen innerhalb einer Rechtsordnung. Insbesondere rechtliche Regelungen und Sachverhalte sind oft an Begriffe gebunden, die im juristischen Kontext eine klar definierte Bedeutung haben. Für die meisten Mitarbeitenden im ÖGD, die beginnen in einer Behörde des ÖGD zu arbeiten, ist die Auseinandersetzung mit diesen Rechtsnormen und den damit einhergehenden Begriffen neu und ungewohnt. Bei näherer Befassung mit diesem Thema empfinden es die meisten jedoch als interessant und spannend. Die Kenntnis der Bedeutung juristischer Begriffe und gesetzlichen Regelungen sowie ihrer Hintergründe und Reichweite, hilft beim Verständnis und vor allem der weiteren Andwendung. 
+Schnell wird deutlich, wie unerlässlich ein gutes Basiswissen in diesem Bereich für die Aufgabenerfüllung im ÖGD ist. 
+Im Folgenden werden zunächst einige rechtliche Begriffe eingeführt und dann wichtige Rechtsnormen erläutert.
 
-Im Rahmen ihrer Tätigkeiten im ÖGD können und müssen Ärztinnen und Ärzte
+Im Rahmen ihrer Tätigkeiten im ÖGD können und müssen Mitarbeitende
 mit Kompetenz und Umsicht Exekutiv-Gewalt (vollziehende Gewalt) im
-Bereichder Öffentlichen Gesundheit ausüben. Sie sind als Tätige in einer
+Bereich der Öffentlichen Gesundheit ausüben. Sie sind als Tätige in einer
 Behörde damit Teil der Demokratie und des Rechtsstaates in Deutschland
 und stärken ihn.
 
 ## Unterschiedliche Rechtsnormen
 
 Eine gesetzliche Regelung oder eine auf gesetzlicher Grundlage ergangene
-Vorschrift generell abstrakter Natur bezeichnet mal als Rechtsnorm. Da
-Rechtsnormen für eine Vielzahl von Sachverhalten Auswirkungen haben
-können, sind sie abstrakt formuliert; aufgrund der Wirkung für eine
+Vorschrift generell abstrakter Natur bezeichnet man als Rechtsnorm. Da
+Rechtsnormen Auswirkungen auf eine Vielzahl von Sachverhalten haben
+können, sind sie abstrakt formuliert; aufgrund der Wirkung auf eine
 Vielzahl von Personen sind sie generell. Der Begriff der Rechtsnorm,
 oder der Rechtsvorschrift bzw. des Rechtssatzes, wird in der
 Rechtswissenschaft verschieden weit definiert. Das zugehörige Adjektiv
@@ -45,63 +41,51 @@ ist normativ.
 
 ### Gesetze
 
-Förmliche Gesetze werden vom parlamentarischen Gesetzgeber, d.h. von
-Bund- und Länderparlamenten, der sogenannten Legislative, mit dem in der
-Verfassung dafür vorgesehenen Verfahren beschlossen (Artikel 76 bis 82
-GG). Sie können sowohl von der Bundesebene, als auch der Landesebene
-erlassen werden.
-
-Gesetze sind für diejenigen verbindlich und unmittelbar anwendbar, an
-die sie gerichtet sind.
+Förmliche Gesetze werden vom parlamentarischen Gesetzgeber (der Legislative) beschlossen [https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321319/verordnung-rechtsverordnung/]. Dies können Gesetze sein, die vom Deutschen Bundestag oder von Parlamenten der einzelnen Bundesländer mit dem dafür in der
+Verfassung vorgesehenen Verfahren verabeschiedet werden (Artikel 76 bis 82
+GG). Gesetze sind für diejenigen verbindlich und unmittelbar anwendbar, an
+die sie gerichtet sind. Gesetze legen Regeln zu menschlichem Verhalten fest und legen damit den Rahmen für zwischenmenschlichen Interaktionen und gesellschaftliches Zusammenleben. Sie beinhalten dabei zumeist keine genauen Einzelheiten der Regelungen. Gesetzte müssen in Kraft treten, um Gültigkeit zu erlangen. 
 
 ### (Rechts-)Verordnungen
 
-Rechtsverordnungen (auch Verordnungen genannt) werden von Regierungs-
+Rechtsverordnungen (auch Verordnungen genannt) sind auf Gesetzen aufbauende Regelungen und
+bedürfen der Ermächtigung durch ein Gesetz. Sie werden von Regierungs-
 oder Verwaltungsorganen, der sogenannten Exekutive, erlassen und
-durchlaufen kein parlamentarisches Verfahren. Rechtsverordnung genannt,
-haben sie die selbe Verbindlichkeit wie Gesetze. Rechtsverordnungen
-bedürfen der Ermächtigung durch ein Gesetz.
-
-Sie sind Regelungen, die zur Umsetzung eines bestimmten Gesetzes
-notwendig sind. Was die Verordnung regeln soll, muss im Gesetz
+durchlaufen kein parlamentarisches Verfahren. Rechtsverordnung haben die selbe Verbindlichkeit wie Gesetze. 
+Rechtsverordnung sind Regelungen, die zur Umsetzung eines bestimmten Gesetzes
+notwendig sind und ausführen, wie dieses Gesetz umgesetzt werden soll. Was die Verordnung regeln soll, muss im Gesetz
 festgelegt sein.
+Durchführungsbestimmung legen im Detail fest, wie eine Verordnung oder ein Gesetz praktisch umzusetzen und anzuwenden i
 
-In der EU ist eine Verordnung ein Rechtsakt, der nach seiner
-Verabschiedung in den Mitgliedstaaten unmittelbar Geltung hat, d.h. eine
-EU-Verordnung muss nicht wie eine EU-Richtlinie durch die nationalen
-Parlamente in innerstaatliche Gesetze umgesetzt werden.
+### Rechtsakte auf EU-Ebene
+
+Auf Ebene des Rechts der Europäischen Union (EU) gibt es verschiedene Rechtsakte mit teils vom nationalen Kontext abweichender Bedeutung. Die EU kennt Verordnungen, Richtlinien, Beschlüsse, Empfehlungen und Stellungnahmen. EU-Verordnungen werden entsprechend des EU-Gesetzgebungsverfahrens beschlossen und gelten unmittelbar und verbindlich in allen Mitgliedsstaaten der EU, ohne dass sie durch die nationalen Parlamente in innterstaatliches Recht umgesetzt werden müssen [Source:  https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=LEGISSUM%3Aregulation&qid=1761561226957]. Sie entfalten ihre Rechtswirkungen gleichzeitig, automatisch und einheitlich bindend in allen Rechtsordnungen der EU-Mitgliedstaaten. Richtlinien sind Rechtsakte, in dem ein von den EU-Ländern zu erreichendes Ziel festgelegt wird [Source:  https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=LEGISSUM%3Aregulation&qid=1761561226957https://european-union.europa.eu/institutions-law-budget/law/types-legislation_de]. Es obliegt den nationalen Parlamenten eigene Rechtsvorschriften zur Verwirklichung dieser Ziele zu erlassen.
 
 Gesetze und Verordnungen sind für den ÖGD verbindliche Vorschriften.
 
-### Richtlinien
-
-Eine Richtlinie ist ein Rechtsakt, in dem ein von allen EU-Ländern zu
-erreichendes Ziel festgelegt wird. Es ist jedoch Sache der einzelnen
-Länder, eigene Rechtsvorschriften zur Verwirklichung dieses Ziels zu
-erlassen.
 
 ### Beschlüsse
 
 Beschlüsse sind für diejenigen verbindlich und unmittelbar anwendbar, an
-die sie gerichtet sind. Beispielsweise als richterlicher Entscheidung,
-z.B. ein Urteil oder Beschluss gegenüber einer Privatperson.
+die sie gerichtet sind. Beispielsweise ist ein richterliches Urteil oder ein richterlicher Beschluss eine Entscheidung gegenüber einer Privatperson, an welche sich die Person zu halten hat.
 
 ### Satzungen
 
-Satzungen sind Normen, die von Selbstverwaltungskörperschaften, z.B.
+Satzungen sind Normen, die von Selbstverwaltungskörperschaften, wie z.B.
 Vereinen, zur Regelung ihrer eigenen Angelegenheiten erlassen werden.
 
 Sie werden von den Organen der Selbstverwaltungskörperschaften
 beschlossen.
 
+
 ## Hauptprinzipien des Rechtsstaates
 
 Ein Hauptprinzip des deutschen Rechtsstaates sind die unantastbaren
-Grundsätze der verfassungsrechtlichen Ordnung ( Art. 20 Abs. 3 GG, Art.
+Grundsätze der verfassungsrechtlichen Ordnung (Art. 20 Abs. 3 GG, Art.
 79 Abs. 3 GG).
 
 ### Vorrang des Gesetzes
-
+> Diesen Abschnitt weniger verklausuliert bzw. "Vorrang des Gesetztes" erklären
 Zu den Prinzipien des deutschen Rechtsstaates gehört die Gesetzmäßigkeit
 der Verwaltung, d.h., dass für die Verwaltung das Gesetz Richtschnur und
 Grenze des Verwaltungshandelns ist. Der Grundsatz ist dabei Vorrang des
@@ -125,28 +109,25 @@ ist.
 
 Der Vorbehalt des Gesetzes ist ein zentrales Instrument zur Sicherung
 von<span class="approved-insertion" data-user="20" data-username="ptinnemann" data-date="26170320">
-Grundrechten</span> und bedeutet, dass (belastende) Hoheitsakte nur
+Grundrechten</span>. Es bedeutet, dass sogenannte Hoheitsakte, die belastend für die davon betroffenen Personen sind, nur
 aufgrund einer gesetzlichen Ermächtigung ergehen dürfen. Wenn ein
 Grundrecht nach dem Grundgesetz durch ein anderes Gesetz oder wegen
 eines anderen Gesetzes eingeschränkt werden soll, muss diese
-Einschränkung für alle gelten.
+Einschränkung für alle gelten [Quellenangabe Wikipedia]
 
 Ein Einzelfall soll gemäß dem Artikel 19 Absatz 1 Satz 1 GG des Verbots
 des Einzelfallgesetzes ausgeschlossen sein.
 
 Das bedeutet für die praktische Arbeit im ÖGD, dass im ÖGD tätige
-Mitarbeitende genau wie die anderen Verwaltungsbereiche, nicht von sich
+Mitarbeitende genau wie Mitarbeitende aus anderen Verwaltungsbereichen, nicht von sich
 aus tätig werden dürfen. Für alles Handeln muss immer eine “gesetzliche
-Grundlage” vorhanden sein und sollte auch benannt werden können.
+Grundlage” vorhanden sein und sie sollte auch benannt werden können.
+
 
 ## Kompetenzen der Gesetze
 
-Die Kompetenzen zur Gesetzgebung im Gesundheitswesen sind auf Bund und
-Länder unterschiedlich verteilt.
-
-In Artikel 74 des Grundgesetzes sind die wichtigsten Zuständigkeiten für
-die Gesetzgebung im Gesundheitswesen festgelegt. Nach der
-konkurrierenden Gesetzgebung ist Gesundheit Ländersache. Daher werden
+Nach dem Grundgesetz (GG) ist die Zuständigkeit zur Gesetzgebung zwischen Bund und Ländern durch die sogenannte ausschließliche und die konkurrierende Gesetzgebung geregelt. In den in Art 73 GG benannten Bereichen der ausschließlichen Gesetzgebung des Bundes steht diesem der Beschluss von Gesetzten zu. Die Länder haben die Befugnis zur Gesetzgebung für diese Bereiche nur, wenn sie dazu durch ein Bundesgesetz ausdrücklich ermächtigt werden. In den nach Art 74 GG definierten Bereichen der konkurrierenden Gesetzgebung hingegen haben die Länder die prinzipielle Befugnis zur Gesetzgebung, solange und soweit der Bund von seiner Gesetzgebungszuständigkeit nicht selbst durch den Beschluss eines Gesetzes Gebrauch gemacht hat. Entsprechend dieses Prinzips der
+konkurrierenden Gesetzgebung ist Gesundheit als Ländersache definiert. Daher werden
 die rechtlichen Rahmenbedingungen für den ÖGD im Wesentlichen nicht
 durch bundeseinheitliche, sondern durch landesgesetzliche Regelungen der
 einzelnen Bundesländer vorgegeben.
@@ -188,8 +169,7 @@ Darüber hinaus werden auch in einzelnen Regelungen der
 Sozialgesetzbücher (SGB) und einer Reihe weiterer Gesetze und
 Verordnungen für den ÖGD relevante rechtliche Regelungen getroffen.
 
-### Grundgesetz
-
+## Grundgesetz
 Nach dem zweiten Weltkrieg wurde das Grundgesetz als Verfassung für die
 Bundesrepublik Deutschland geschrieben und ist damit die rechtliche
 Grundordnung. Seit der Wiedervereinigung gilt das Grundgesetz für das
@@ -261,14 +241,15 @@ GG)
 
 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Die stationäre Unterbringung eines nicht einsichtsfähigen oder einsichtswilligen Patienten zur Therapie einer offenen ansteckungsfähigen Tuberkulose. Ein Amtsarzt/eine Amtsärztin kann in einem solchen Fall die Isolierung eines Krankheitsverdächtigen im Krankenhaus anordnen und das Grundrecht auf Freiheit der Person eingeschränken werden. Das Aufheben der Isolierung kann durch das Krankenhaus oder ein/e angestellten Arzt/Ärztin nicht aufgehoben werden. Ein Recht hierzu hat die betreffende Klinikleitung nicht |
+| Die stationäre Unterbringung eines nicht einsichtsfähigen oder einsichtswilligen Patienten zur Therapie einer offenen ansteckungsfähigen Tuberkulose. Ein Amtsarzt/eine Amtsärztin kann in einem solchen Fall die Isolierung eines Krankheitsverdächtigen im Krankenhaus anordnen und das Grundrecht auf Freiheit der Person kann somit eingeschränken werden. Das Aufheben der Isolierung kann durch das Krankenhaus oder ein/e angestellten Arzt/Ärztin nicht aufgehoben werden. Ein Recht hierzu hat auch die betreffende Klinikleitung nicht |
 | <span class="approved-insertion" data-user="20" data-username="ptinnemann" data-date="26170330">KASTEN Beispiel: Tuberkuloseerkranung und Unterbringung</span>                                                                                                                                                                                                                                                                                                                                                                   |
+
 
 ### Sozialgesetzbuch (SGB)
 
 Im Sozialgesetzbuch (SGB I, §1(1)) ist das Recht zur Verwirklichung
 sozialer Gerechtigkeit und sozialer Sicherheit auf Sozialleistungen,
-einschließlich sozialer und erzieherischer Hilfen, gestalten. Es soll
+einschließlich sozialer und erzieherischer Hilfen, ausgestaltet. Es soll
 dazu beitragen, ein menschenwürdiges Dasein zu sichern mit gleichen
 Voraussetzungen für die freie Entfaltung der Persönlichkeit,
 insbesondere auch für junge Menschen. Es soll die Familie schützen und
@@ -283,11 +264,11 @@ Landesgesetzen geregelt.
 
 ## Föderalismus der Bundesrepublik
 
-Die Bundesrepublik Deutschland ist ein föderaler Bundesstaat ( Art 20
+Die Bundesrepublik Deutschland ist ein föderaler Bundesstaat (Art 20
 Absatz 1, GG) in dem die Gesetzgebungskompetenz grundsätzlich in allen
 Belangen bei den Bundesländern liegt (Art 70 GG). Ausnahmen sind bspw.,
 wenn der Staat ein besonderes Interesse an der bundesweiten Regelung
-hat, etwa zur Gefahrenabwehr.
+hat, etwa zur Gefahrenabwehr. In diesen Fällen bricht Bundesrechts stets Landesrecht (Art 31 GG).
 
 ### Konkurrierende Gesetzgebung
 
@@ -347,7 +328,7 @@ für den ÖGD sind:
 
   - Hygieneverordnungen (nach § 23 IFSG)
 
-  - Infektionshygieneverordnungen ( nach § 36 IFSG)
+  - Infektionshygieneverordnungen (nach § 36 IFSG)
 
 ### Relevante Gesetze: Bundesebene
 
@@ -355,8 +336,7 @@ Beispiele für Bundesgesetze mit besonderer Bedeutung für den ÖGD:
 
   - Infektionsschutzgesetz (IfSG)
 
-  - Sozialgesetzbücher (insbesondere § 20 und 21§ SGB
-    V)
+  - Sozialgesetzbücher (insbesondere § 20 und 21§ SGB V)
 
   - [Präventionsgesetz<span class="approved-insertion" data-user="20" data-username="ptinnemann" data-date="26170330">
     (PrävG)</span>](https://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&start=//*%255B@attr_id=%27bgbl115s1368.pdf%27%255D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl115s1368.pdf%27%5D__1570220154529 "PrävG")

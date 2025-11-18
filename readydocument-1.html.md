@@ -16,13 +16,15 @@ nav_order: 1
    <p></p>
  
  
-**Gesundheit ist nicht alles, aber ohne Gesundheit ist alles nichts.**
-
-(Arthur Schopenhauer)
 
 Der Öffentliche Gesundheitsdienst (ÖGD) erfüllt als zentraler Akteur der
 Sorge um die Gesundheit der Bevölkerung eine Vielzahl unterschiedlicher
-Aufgaben. Er tut dies
+Aufgaben. Der ?GD f?rdert und sch?tzt die Gesundheit der Bev?lkerung. Der ?GD arbeitet partnerschaftlich mit vielen Akteuren zusammen, übernimmt
+öffentliche Verantwortung und verbindet Theorie und Praxis. Er zeigt
+auf und informiert darüber was die Menschen krank macht und was sie
+gesund hält. 
+
+Er tut dies
 
   - mit verschiedenen Bundesbehörden;
 
@@ -31,9 +33,12 @@ Aufgaben. Er tut dies
 
   - auf kommunaler Ebene mit den Gesundheitsämtern vor Ort.
 
-Er ist staatlich bzw. kommunal organisiert und engagiert sich orientiert
-an den Bedürfnissen aller Menschen. Gemeinsam mit der ambulanten und
-stationären individualmedizinischen Versorgung bildet der ÖGD die Basis
+Er ist staatlich bzw. kommunal organisiert.In den Bereichen Gesundheitsschutz, Prävention, Gesundheitsförderung und
+subsidiäre Individualmedizin ist der ÖGD für die Gesundheit jedes
+einzelnen und aller Menschen in einem umschriebenen Gebiet zuständi und engagiert sich orientiert
+an den Bedürfnissen der Menschen. 
+
+Gemeinsam mit der ambulanten und stationären individualmedizinischen Versorgung bildet der ÖGD die Basis
 des Gesundheitswesens. Er leistet vorrangig bevölkerungsmedizinisch und
 epidemiologisch einen entscheidenden Beitrag zur gesundheitlichen
 Versorgung jedes Einzelnen und der gesamten Bevölkerung in der
@@ -43,16 +48,9 @@ Die Tätigkeiten und die Verantwortlichkeiten des ÖGD zum Schutz, zur
 Bewahrung und zur Förderung der Gesundheit sind durch unterschiedliche
 Rechtsnormen, z.B. Bundes- und Ländergesetze, determiniert. Diese
 festgelegten Aufgaben erfüllt der ÖGD, dem Prinzip des Vorbehalts des
-Gesetzes folgend, nicht ohne gesetzliche Ermächtigung und beachtet, beim
-Handeln die bestehenden Gesetze, dem Vorrang des Gesetzes entsprechend.
+Gesetzes folgend, nicht ohne gesetzliche Ermächtigung (s. Kapitel "06. Rechtsnormen")
 
-In den Bereichen Gesundheitsschutz, Prävention, Gesundheitsförderung und
-subsidiäre Individualmedizin ist der ÖGD für die Gesundheit jedes
-einzelnen und aller Menschen in einem umschriebenen Gebiet zuständig. Er
-arbeitet partnerschaftlich mit vielen Akteuren zusammen, übernimmt
-öffentliche Verantwortung und verbindet Theorie und Praxis. Er zeigt
-auf und informiert darüber was die Menschen krank macht und was sie
-gesund hält.
+
 
 ## Tätigkeiten und Ziele des ÖGD
 
@@ -64,9 +62,9 @@ Menschen und des gesamten Volkes”
 <span class="approved-insertion" data-user="20" data-username="ptinnemann" data-date="26166820"><span class="citation">(“Bundesärzteordnung,”
 2019)</span></span>.
 
-Während Ärztinnen und Ärzte in der ambulanten und stationären Medizin
-überwiegend individualmedizinisch tätig sind, erfüllen im ÖGD tätige
-Ärztinnen und Ärzte in erster Linie bevölkerungsmedizinische Aufgaben.
+Während ?rztliches Personal in der ambulanten und stationären Medizin
+überwiegend individualmedizinisch tätig ist, erfüllt im ÖGD tätiges
+?rztliches Personal in erster Linie bevölkerungsmedizinische Aufgaben.
 Dabei hat der ÖGD originäre, komplementäre und subsidiäre Aufgaben. Die
 originären Aufgaben obliegen ausschließlich dem ÖGD, die komplementären
 Aufgaben werden anteilig und gleichberechtigt mit anderen Akteuren
@@ -88,12 +86,12 @@ Ebenso überwacht er kontinuierlich und systematisch die Trink- und
 Badewasserqualität.
 
 Er initiiert präventive und re­habilita­tive Maßnahmen und überwacht
-erforderliche Hygiene- und Bekämpfungsmaßnahmen, um Infektionsketten zu
-unterbrechen und die Weiterverbreitung der Erkrankungen zu verhindern.
+erforderliche Hygiene- und Infektionsschutzsmaßnahmen, um Infektionsketten zu
+unterbrechen und die Weiterverbreitung von Erkrankungen zu verhindern.
 Der ÖGD berät und informiert die Bevölkerung unabhängig, frühzeitig und
 fachlich fundiert, z.B. zu Infektionserkrankungen und zur
-Impfprävention. Zur Prävention nosokomialer Infektionen überwacht der
-ÖGD z.B. Krankenhäuser, Arztpraxen und andere medizinische
+Impfprävention. Zur Prävention nosokomialer Infektionen überwacht und ber?t der
+ÖGD z.B. Krankenhäuser, ?rztliche Praxen und andere medizinische
 Einrichtungen infektionshygienisch hinsichtlich der Einhaltung
 rechtlicher und technischer Erfordernisse. Er berät unter anderem zum
 Hygienemanagement von Patientinnen und Patienten mit multiresistenten
@@ -103,7 +101,7 @@ Weitere wesentliche Aufgaben des ÖGD sind:
 
   - die Kommunalhygiene
 
-  - der gesundheitliche Umweltschutz
+  - der gesundheitliche Umweltschutz 
 
   - die Umweltmedizin
 
@@ -119,17 +117,36 @@ Verhütung und Bekämpfung meldepflichtiger übertragbarer Krankheiten
 nimmt der ÖGD im Rahmen der kommunalen Gesundheitsfürsorge subsidiär
 sozialkompensatorisch die gesundheitliche Versorgung von Menschen wahr.
 
-Individualmedizinisch werden Bevölkerungsgruppen versorgt, die keinen
+Das Subsidiaritätsprinzip besagt, dass Verantwortung möglichst der niedrigsten Entscheidungsebene zugewiesen werden soll, um größtmögliche Selbstbestimmung
+zu erreichen. (Höhere) staatliche Institutionen sollen also nur dann
+(aber auch immer dann) regulativ eingreifen, wenn die Möglichkeiten des Einzelnen, einer kleineren Gruppe
+oder niedrigeren Hierarchie-Ebene allein nicht ausreichen, eine bestimmte Aufgabe zu lösen.(Quelle: https://de.wiktionary.org/wiki/Subsidiarit%C3%A4t; https://de.wikipedia.org/wiki/Subsidiarit%C3%A4t)
+
+Subsidiarität ist die Aufgabe von Staat und Gesellschaft,
+um die Grundvoraussetzungen für eine freie, selbstbestimmte und von
+staatlicher Hilfe weitgehend unabhängige Lebensgestaltung zu schaffen.
+Subsidiarität ist somit als Grundsatz des hilfreichen Beistandes zu
+sehen, mit Förderung und Stärkung der Selbsthilfe und Orientierung an
+den Interessen der Betroffenen. 
+Sie betont als gesellschaftspolitische
+Regel die Eigenverantwortung des Menschen gegenüber der
+gesellschaftlichen Verantwortung, der Staat darf und sollte nur dann
+eintreten, wenn die Kräfte des eigenverantwortlichen Individuums nicht
+ausreichen. Bei der Erfüllung sozialstaatlicher Aufgaben räumt das
+Prinzip der Subsidiarität freien Trägern einen bedingten Vorrang
+gegenüber staatlichen Akteuren ein.
+
+Das heißt, Bevölkerungsgruppen, die keinen
 oder nur einen erschwerten Zugang zur ambulanten oder stationären
-Krankenversorgung haben. Im Rahmen dieses Aufgabenspektrums nutzt der
-ÖGD eine Vielzahl verschiedener Kompetenzen, z.B.:
+Krankenversorgung haben, werden durch den ÖGD individualmedizinisch versorgt. 
 
-  - AIDS- und STD-Beratungsstellen für die niedrigschwellige Beratung zu
-    sexuell übertragbaren Erkrankungen
-    (STD),
+In dieses Aufgabenspektrum fallen z.B.:
 
-  - <span class="approved-insertion" data-user="20" data-username="ptinnemann" data-date="26166830">B</span>ehindertenberatungsstellen
-    für die Betreuung chronisch kranker, behinderter oder von
+  - Beratungsstellen für eine niedrigschwellige Beratung und Diagnostik zu
+    HIV und anderen sexuell und durch Blut ?bertragenen Infektionen
+    (STI),
+
+  - Beratungsstellen f?r Menschen mit Behinderung, chronischen Erkrankungen und von 
     Behinderung bedrohter Personen und deren Angehörigen,
 
   - Kinder- und Jugendgesundheitsdienste;
@@ -138,11 +155,10 @@ Krankenversorgung haben. Im Rahmen dieses Aufgabenspektrums nutzt der
 
 Bei Erkrankung oder in besonderen gesundheitlichen Lagen mit
 medizinischem Versorgungsbedarf, z.B. bei einer Schwangerschaft, werden
-Personen beim Zugang zu adäquater gesundheitlicher oder direkt
-medizinischer Versorgung, bzw. Betroffene bei der Integration in die
-bestehenden sozialen Sicherungssysteme, unterstützt.
+Personen beim Zugang zu adäquater gesundheitlicher Versorgung und bei der Integration in die
+bestehenden sozialen Sicherungssysteme unterstützt.
 
-Auch unterstützt der ÖGD chronisch kranke, behinderte oder von
+Auch unterstützt der ÖGD Menschen mit Behinderung, mit chronischen Erkrankungen oder chronisch kranke, behinderte oder von
 Behinderung bedrohte Personen bei der Beantragung von Leistungen nach
 dem Sozialgesetzbuch (SGB), Familien ohne umfassenden Anspruch auf
 Gesundheitsleistungen bei der frühzeitigen Versorgung der Kinder mit
@@ -156,7 +172,7 @@ Aufgabe des kommunalen ÖGD ist die Erstellung amtsärztlicher Gutachten,
 Stellungnahmen und Zeugnisse für z.B. Sozialleistungsträger, Gerichte
 und andere öffentliche Auftraggeber. Er hilft bei bestimmten
 Fragestellungen wie z.B. zur Notwendigkeit und Angemessenheit
-medizinischer Behandlungen und Hilfen, zur Dienstfähigkeit von Beamten
+medizinischer Behandlungen und Hilfen, zur Dienstfähigkeit von verbeamteten Personen
 oder zur Verhandlungsfähigkeit vor Gericht etc.
 
 ### Gesundheitsfördernde Tätigkeit
@@ -169,14 +185,14 @@ soweit möglich den Gesundheitszustand der gesamten Bevölkerung oder
 bestimmter Bevölkerungsgruppen, um drohende Gefahren festzustellen und
 zu beseitigen oder auf deren Beseitigung hinzuwirken. Dazu gehört auch
 die fachliche Beratung politischer Gremien und Träger öffentlicher
-Auf­gaben zu gesundheitlichen Fragen. z.B. zur gesundheitlichen
+Aufgaben zu gesundheitlichen Fragen. z.B. zur
 medizinischen Versorgung und zu Planungs- und Gestaltungsaufgaben in der
 Gesundheitsförderung.
 
 Der ÖGD übernimmt planerische und koordinierende Funktionen im Bereich
 der Gesundheitsförderung, der Prävention und der medizinischen
 Versorgung sowie der öffentlichen Hygiene. Er bringt seine moderierenden
-und kommunikativen Kompetenzen ein
+und kommunikativen Kompetenzen u.a. ein
 
   - in Gesundheitskonferenzen
 
@@ -186,7 +202,7 @@ und kommunikativen Kompetenzen ein
   - bei der kommunalen Planung von Gesundheitsförderung und Prävention
 
   - bei der gerechten Verteilung medizinisch-pflegerischer
-    Versorgungsangebote ein.
+    Versorgungsangebote.
 
 Der ÖGD strebt damit an, das Prinzip Gesundheit in allen Politikfeldern
 (“health in all policies”) in die Gremien der jeweiligen Handlungsebenen
@@ -202,8 +218,8 @@ Sinne der Daseinsvorsorge, interdisziplinär und multiprofessionell.
 
 Der Fokus der Tätigkeit des ÖGD liegt auf dem Gemeinwohl mit
 Konzentration auf fachlich prioritäre Aufgaben. Alle Mitarbeitenden des
-ÖGD sind unvoreingenommen und ohne persönliche ökonomische Interessen
-tätig. Aufgrund dieser Unabhängigkeit respektieren viele Akteure des
+ÖGD sollen unvoreingenommen und ohne persönliche ökonomische Interessen
+tätig sein. Aufgrund dieser Unabhängigkeit respektieren viele Akteure des
 Gesundheitswesens den ÖGD als kompetente neutrale Instanz und wichtige
 Quelle unabhängiger Daten und Informationen.
 
@@ -216,7 +232,7 @@ der Zukunft.
 
 Die öffentliche Daseinsvorsorge sichert der Bevölkerung den Zugang zu
 existentiell notwendigen Gütern und Leistungen. Dazu gehören z.B. die
-Versorgung mit sauberem Trinkwasser, Gas und Strom, die Abwasser- und
+Versorgung mit sauberem Trinkwasser, einer Energieversorgung, die Abwasser- und
 Müllentsorgung, der öffentliche Personennahverkehr, der Zugang zu
 Bildung und Gesundheit sowie die öffentliche Sicherheit. Die öffentliche
 Daseinsvorsorge dient der grundlegenden Versorgung der Bevölkerung und
@@ -231,42 +247,40 @@ bedarfsorientierte Sozialhilfe für hilfebedürftige Personen
 [](https://de.wikipedia.org/wiki/Sozialhilfe) zusammen.
 
 Vor dem Hintergrund zunehmender gesellschaftlicher und gesundheitlicher
-Ungleichheiten sollte wieder zunehmend die Frage gestellt werden, ob der
-Staat zukünftig wieder stärker fürsorglich im Sinne einer gemeinnützigen
+Ungleichheiten sollte wieder verstärkt die Frage gestellt werden, ob der
+Staat wieder stärker fürsorglich im Sinne einer gemeinnützigen
 fürsorglichen Wohlfahrtspflege tätig sein sollte.
 
-In diesem Kontext ist Subsidiarität Aufgabe von Staat und Gesellschaft,
-um die Grundvoraussetzungen für eine freie, selbstbestimmte und von
-staatlicher Hilfe weitgehend unabhängige Lebensgestaltung zu schaffen.
-Subsidiarität ist somit als Grundsatz des hilfreichen Beistandes zu
-sehen, mit Förderung und Stärkung der Selbsthilfe und Orientierung an
-den Interessen der Betroffenen. Sie betont als gesellschaftspolitische
-Regel die Eigenverantwortung des Menschen gegenüber der
-gesellschaftlichen Verantwortung, der Staat darf und sollte nur dann
-eintreten, wenn die Kräfte des eigenverantwortlichen Individuums nicht
-ausreichen. Bei der Erfüllung sozialstaatlicher Aufgaben räumt das
-Prinzip der Subsidiarität freien Trägern einen bedingten Vorrang
-gegenüber staatlichen Akteuren ein.
 
 ### Multiprofessionell
 
-Der ÖGD erfüllt seine Aufgaben interdisziplinär und multiprofessionell,
-unter anderem mit Ärztinnen verschiedener Facharztkompetenzen, mit
-Diplom-Psycholog/innen, Diplom-Sozialpädagog/innen,
-Gesundheitsingenieur/innen, Gesundheitswissenschaftler/innen,
-Hygienefachkräften, Hygienekontrolleur/innen, Medizinischen
-Fachangestellten, Sozialmedizinischen Assistent/innen,
-Verwaltungsfachkräften, Zahnärzt/innen, Zahnmedizinischen
-Fachangestellten und Zahn-Prophylaxekräften sowie mit Vertreter/innen
-verschiedener weiterer Gesundheits- und Sozialberufe.
+Der ÖGD erfüllt seine Aufgaben interdisziplinär und multiprofessionell. Zu den im ÖGD tätigen Berufsgruppen zählen u.a.:
+- ärztliches Personal
+- Apothekerinnen und Apotheker
+- Beauftragte des Kinderschutzes im ÖGD
+- Hygienebeauftragte
+- Hygienekontroleurinnen und Hygienekontrolleure
+- Lebensmittelkontrolleurinnen und -kontrolleure
+- Psychologisch und psychotherapeutisch tätiges Personal
+- Rechtsberaterinnen und Rechtsberater
+- Sozialpädagogisch tätiges Personal
+- Sozialmedizinische Assistentinnen und Assistenten
+- Verwaltungsfachkräfte
+- zahnärztliches Personal und Zahn-Prophylaxekräfte
 
-Dabei arbeitet der ÖGD partnerschaftlich mit vielen Akteuren aus anderen
-Bereichen zusammen.
+sowie Vertreterinnen und Vertreter weiterer Gesundheits- und Sozialberufe.
+
+Für das Berichtsjahr 2023 wurde erstmals ein regionales Gesundheitspersonalmonitoring geschaffen. 
+Detaillierte Daten und Indikatoren mit Regionalkarten zum Personal im Öffentlichen Gesundheitsdienst im Rahmen des regionalen Gesundheitspersonalmonitorings
+sind ab Berichtsjahr 2023 im Informationssystem der Gesundheitsberichterstattung des Bundes (www.gbe-bund.de) abrufbar.
+
+Der ÖGD arbeitet partnerschaftlich mit vielen Akteuren aus anderen
+Fachdisziplinen und Sektoren (z.B. Umweltbehörden, Stadtplanung) inter- und transdisziplinär zusammen. 
 
 ## Finanzierung des ÖGD
 
 Der ÖGD wird überwiegend aus steuerfinanzierten öffentlichen Geldern
-finanziert und ist nicht Teil der Selbstverwaltung von gesetzlich
+finanziert. Der ÖGD ist nicht Teil der Selbstverwaltung von gesetzlich
 Krankenversicherten und Beitragzahlenden.
 
 Der Bund trägt die Kosten für die Bundesinstitute und Bundesbehörden,
@@ -276,6 +290,9 @@ dem Gebiet des Öffentlichen Gesundheitswesens.
 Die kommunalen Gesundheitsämter werden von den Ländern und Kommunen
 finanziert. Darüber hinaus kann sich der ÖGD durch Gebühren teilweise
 refinanzieren.
+
+Als Reaktion auf Herausforderungen wie die COVID-19-Pandemie entstand der Pakt für den Öffentlichen Gesundheitsdienst als Sonderprogramm:
+Für den Zeitraum 2021–2026 stellten Bund und Europäische Union insgesamt 4 Milliarden Euro zur Verfügung.
 
 Aktuell ist eine systematische Ermittlung der zur Finanzierung des ÖGD
 entstehenden Kosten, differenziert nach den Kostenträgern Bund, Ländern
@@ -392,8 +409,8 @@ Gerichtsbezirkes determiniert. Insgesamt gibt es in Deutschland über
 Die meisten Gesundheitsämter sind unterhalb der Landesebene einer
 kommunalen Gebietskörperschaft mit eigenen Organen, wie z.B. einem
 Bürgermeister oder einem Landrat zugeordnet. Insgesamt gibt es in
-Deutschland (Stand Mai 2019) 383 Gesundheitsämter mit über 17.000 für
-die Gesundheit der Bevölkerung tätigen multiprofessionellen Fachkräften,
+Deutschland (Stand Mai 2019) 383 Gesundheitsämter mit über 26 000 Personen in Gesundheitsämtern (einschließlich externe Mitarbeitende, Stand: 2025, Quelle: Destatis).
+tätigen multiprofessionellen Fachkräften,
 die ein breites Aufgabenspektrum erfüllen und in der Gebietskörperschaft
 hoheitliche Aufgaben übernehmen.
 
