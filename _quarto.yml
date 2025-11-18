@@ -1,0 +1,38 @@
+project:
+  type: book
+
+book:
+  title: "Lehrbuch Öffentliche Gesundheit"
+  author: "Lehrbuch-Gruppe"
+  date: "8/18/2021"
+  navbar:
+    right:
+      - text: "Beitragen"
+        href: CONTRIBUTING.qmd
+      - icon: github
+        href: https://github.com/
+        aria-label: GitHub
+  page-footer:
+    left: Das Lehrbuch für die Öffentliche Gesundheit
+    right: '[Impressum](about.qmd)'  
+  chapters:
+    - index.qmd
+    - content/01_grundlagen.qmd
+    - content/02_zahlen.qmd
+    - content/03_begriffsbestimmungen.qmd
+    - content/04_geschichte.qmd
+    - content/05_aufgaben.qmd
+    - content/06_aufbau.qmd
+    - content/07_rechtsnormen.qmd
+    - content/08_verwaltungshandeln.qmd
+    
+# bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    css: styles/custom.scss
+  pdf:
+    documentclass: scrreprt
+  epub:
+    cover-image: cover.png

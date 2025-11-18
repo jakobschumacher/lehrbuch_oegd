@@ -1,0 +1,65 @@
+# Der ÖGD in Zahlen
+
+Der Föderalismus ist das staatliche Organisationsprinzip der
+Bundesrepublik Deutschland, einem Bundesstaat mit sechzehn Ländern als
+Gliedstaaten. Die Ausübung der Staatsgewalt ist durch das Grundgesetz
+zwischen Bund und Ländern aufgeteilt.
+
+Die Verwaltungsstrukturen und Zuständigkeiten der sechzehn Bundesländer
+sind nur zum Teil vergleichbar. Dreizehn der Bundesländer sind
+sogenannte Flächenländer, die drei Bundesländer Berlin, Bremen, Hamburg
+sind sogenannte Stadtstaaten. Die Flächenländer Bayern, Hessen und
+Nordrhein-Westfalen sind in Regierungsbezirke, Baden-Württemberg in
+Regionen aufgeteilt.
+
+In den dreizehn Flächenländern sind die kleineren Gemeinden in
+Landkreisen oder ähnlichen Gemeindeverbänden zusammengefasst. Kleine und
+kleinste Gemeinden gehören teilweise noch zu einem Amt oder einem
+ähnlichen Gemeindeverband. Jede politisch selbständige Gemeinde wird
+durch eine Postleitzahl für den Sitz der Gemeindeverwaltung, einen
+amtlichen Gemeindeschlüssel oder die Schlüsselnummer des
+Gerichtsbezirkes determiniert. Insgesamt gibt es in Deutschland über
+10.000 Gemeinden.
+
+Die meisten Gesundheitsämter sind unterhalb der Landesebene einer
+kommunalen Gebietskörperschaft mit eigenen Organen, wie z.B. einem
+Bürgermeister oder einem Landrat zugeordnet. Insgesamt gibt es in
+Deutschland (Stand Mai 2019) 383 Gesundheitsämter mit über 26 000 Personen in Gesundheitsämtern (einschließlich externe Mitarbeitende, Stand: 2025, Quelle: Destatis).
+tätigen multiprofessionellen Fachkräften,
+die ein breites Aufgabenspektrum erfüllen und in der Gebietskörperschaft
+hoheitliche Aufgaben übernehmen.
+
+::: {#tbl-gesundheitsaemter}
+
+| Bundesland | Anzahl Gesundheitsämter | Gesundheitsämter pro 1 Mio. Einwohner | Einwohner pro Gesundheitsamt | Quelle |
+|------------|-------------------------|----------------------------------------|------------------------------|--------|
+| Baden-Württemberg | 35 | 3,2 | 314.955 | [https://www.gesundheitsamt-bw.de/lga/DE/Startseite/OEGD_BW/Gesundheitsaemter/Seiten/default.aspx](https://www.gesundheitsamt-bw.de/lga/DE/Startseite/OEGD_BW/Gesundheitsaemter/Seiten/default.aspx) |
+| Bayern | 76 | 5,8 | 171.016 | [https://www.lgl.bayern.de/gesundheit/gesundheitsaemter.htm](https://www.lgl.bayern.de/gesundheit/gesundheitsaemter.htm) |
+| Berlin | 12 | 3,3 | 301.125 | [https://service.berlin.de/standorte/gesundheitsaemter/](https://service.berlin.de/standorte/gesundheitsaemter/) |
+| Brandenburg | 19 | 7,6 | 131.792 | [https://service.brandenburg.de/lis/detail.php/118431](https://service.brandenburg.de/lis/detail.php/118431) |
+| Bremen | 1 | 1,5 | 681.032 | [https://www.gesundheitsamt.bremen.de](https://www.gesundheitsamt.bremen.de) |
+| Hamburg | 7 | 3,8 | 261.512 | [https://hamburg.offenesamt.de/gesundheitsamt/](https://hamburg.offenesamt.de/gesundheitsamt/) |
+| Hessen | 24 | 3,8 | 260.136 | [https://www.laekh.de/buerger-patienten/wichtige-adressen/gesundheitsaemter](https://www.laekh.de/buerger-patienten/wichtige-adressen/gesundheitsaemter) |
+| Mecklenburg-Vorpommern | 8 | 5 | 201.390 | [https://www.lagus.mv-regierung.de/Gesundheit/Gesundheitsämter/](https://www.lagus.mv-regierung.de/Gesundheit/Gesundheitsämter/) |
+| Niedersachsen | 45 | 5,7 | 176.951 | [http://www.hygieneinspektoren-nds.de/gesundheitsaemter_nds/](http://www.hygieneinspektoren-nds.de/gesundheitsaemter_nds/) |
+| Nordrhein-Westfalen | 60 | 3,3 | 298.536 | [https://www.lzg.nrw.de/service/links/gesundheitsaemter_nrw/index.html](https://www.lzg.nrw.de/service/links/gesundheitsaemter_nrw/index.html) |
+| Rheinland-Pfalz | 25 | 6,1 | 162.947 | [https://paartherapeut-finden.de/gesundheitsaemter/189](https://paartherapeut-finden.de/gesundheitsaemter/189) |
+| Saarland | 6 | 6 | 165.698 | [https://www.saarland.de/4080.htm](https://www.saarland.de/4080.htm) |
+| Sachsen | 13 | 3,2 | 313.947 | [https://www.gesunde.sachsen.de/6849.html](https://www.gesunde.sachsen.de/6849.html) |
+| Sachsen-Anhalt | 14 | 6,3 | 158.792 | [https://ms.sachsen-anhalt.de/themen/gesundheit/daten-zur-gesundheit/badegewaesser/kontakte/gesundheitsaemter/](https://ms.sachsen-anhalt.de/themen/gesundheit/daten-zur-gesundheit/badegewaesser/kontakte/gesundheitsaemter/) |
+| Schleswig-Holstein | 15 | 5,2 | 192.655 | [https://www.schleswig-holstein.de/DE/Fachinhalte/G/gesundheits_dienste/Downloads/OeffentlicherGesundheitsdienst/listeGesAemter.html](https://www.schleswig-holstein.de/DE/Fachinhalte/G/gesundheits_dienste/Downloads/OeffentlicherGesundheitsdienst/listeGesAemter.html) |
+| Thüringen | 23 | 10,7 | 93.531 | [https://www.thueringen.de/th3/tlvwa/gesundheit/oeffentlicher_gesundheitsdienst/aemter/](https://www.thueringen.de/th3/tlvwa/gesundheit/oeffentlicher_gesundheitsdienst/aemter/) |
+´´´ 
+: Anzahl der Gesundheitsämter nach Bundesländern (Stand 2019)
+
+:::
+
+Im internationalen (englischen) Sprachgebrauch entspricht ein „Gesundheitsamt” einer „Health Authority“ und „eine Fachärztin/ein
+Facharzt für Öffentliches Gesundheitswesen” einer/einem „Medical specialist for public health care“ bzw. “Consultant in Public Health”.
+Von den 385.149 in Deutschland im Jahr 2017 berufstätigen Ärztinnen und Ärzten waren etwa 2.400 Ärztinnen und Ärzte im ÖGD tätig, davon waren
+785 (0,2 Prozent) Fachärztinnen und Fachärzte für Öffentliches Gesundheitswesen,Stand 10. Mai 2019^[Gesundheitsberichterstattung des Bundes,
+2019]
+
+![Anzahl tätiger Fachärztinnen und Fachärzte für Öffentliches Gesundheitswesen^[Tinnemann et al., Gesundheitswesen 2022; 84(03): 189-198 DOI: 10.1055/a-1510-8764] ](../images/b9787139-90f7-4687-8028-1e9fbb0c7e2d.png)
+
+Die Zahl der im ÖGD der Kommunen, der Länder oder des Bundes tätigen Ärztinnen und Ärzte sinkt seit Jahren kontinuierlich. Nur ca. 400 Zahnärztinnen und Zahnärzte sind hauptamtlich in den Gesundheitsämtern tätig. Die Gesamtzahl der ca. 17.000 Fachkräfte in allen Gesundheitsämtern entspricht annähernd einem halben Prozent der im gesamten Gesundheitswesen tätigen Fachkräfte. Die Gesamtausgaben für den gesamten ÖGD, Personal- und Sachkosten, betragen in Deutschland weniger als ein Prozent der Gesamtausgaben für das Gesundheitswesen.

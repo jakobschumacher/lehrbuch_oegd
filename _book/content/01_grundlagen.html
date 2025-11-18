@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2&nbsp; Grundlagen – Lehrbuch Öffentliche Gesundheit</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../content/02_zahlen.html" rel="next">
+<link href="../index.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-8da5b4427184b79ecddefad3d342027e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles/custom.scss">
+</head>
+
+<body class="nav-sidebar floating nav-fixed">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Lehrbuch Öffentliche Gesundheit</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../CONTRIBUTING.qmd"> 
+<span class="menu-text">Beitragen</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../content/01_grundlagen.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Grundlagen</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Home</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content/01_grundlagen.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Grundlagen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content/02_zahlen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Der ÖGD in Zahlen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content/03_begriffsbestimmungen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Begriffsbestimmungen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content/04_geschichte.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Geschichte</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content/05_aufgaben.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Aufgaben</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content/06_aufbau.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aufbau</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content/07_rechtsnormen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Rechtsnormen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content/08_verwaltungshandeln.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Verwaltungshandeln</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#tätigkeiten-und-ziele-des-ögd" id="toc-tätigkeiten-und-ziele-des-ögd" class="nav-link active" data-scroll-target="#tätigkeiten-und-ziele-des-ögd"><span class="header-section-number">2.1</span> Tätigkeiten und Ziele des ÖGD</a>
+  <ul class="collapse">
+  <li><a href="#bevölkerungsmedizinische-tätigkeit" id="toc-bevölkerungsmedizinische-tätigkeit" class="nav-link" data-scroll-target="#bevölkerungsmedizinische-tätigkeit"><span class="header-section-number">2.1.1</span> Bevölkerungsmedizinische Tätigkeit</a></li>
+  <li><a href="#subsidiär-individualmedizinische-tätigkeit" id="toc-subsidiär-individualmedizinische-tätigkeit" class="nav-link" data-scroll-target="#subsidiär-individualmedizinische-tätigkeit"><span class="header-section-number">2.1.2</span> Subsidiär individualmedizinische Tätigkeit</a></li>
+  <li><a href="#sozialmedizinische-tätigkeit" id="toc-sozialmedizinische-tätigkeit" class="nav-link" data-scroll-target="#sozialmedizinische-tätigkeit"><span class="header-section-number">2.1.3</span> Sozialmedizinische Tätigkeit</a></li>
+  <li><a href="#gesundheitsfördernde-tätigkeit" id="toc-gesundheitsfördernde-tätigkeit" class="nav-link" data-scroll-target="#gesundheitsfördernde-tätigkeit"><span class="header-section-number">2.1.4</span> Gesundheitsfördernde Tätigkeit</a></li>
+  </ul></li>
+  <li><a href="#besonderheiten-des-ögd" id="toc-besonderheiten-des-ögd" class="nav-link" data-scroll-target="#besonderheiten-des-ögd"><span class="header-section-number">2.2</span> Besonderheiten des ÖGD</a>
+  <ul class="collapse">
+  <li><a href="#neutral-und-gemeinwohlorientiert" id="toc-neutral-und-gemeinwohlorientiert" class="nav-link" data-scroll-target="#neutral-und-gemeinwohlorientiert"><span class="header-section-number">2.2.1</span> Neutral und gemeinwohlorientiert</a></li>
+  <li><a href="#im-sinne-der-daseinsvorsorge" id="toc-im-sinne-der-daseinsvorsorge" class="nav-link" data-scroll-target="#im-sinne-der-daseinsvorsorge"><span class="header-section-number">2.2.2</span> Im Sinne der Daseinsvorsorge</a></li>
+  <li><a href="#multiprofessionell" id="toc-multiprofessionell" class="nav-link" data-scroll-target="#multiprofessionell"><span class="header-section-number">2.2.3</span> Multiprofessionell</a></li>
+  </ul></li>
+  <li><a href="#finanzierung-des-ögd" id="toc-finanzierung-des-ögd" class="nav-link" data-scroll-target="#finanzierung-des-ögd"><span class="header-section-number">2.3</span> Finanzierung des ÖGD</a></li>
+  <li><a href="#leitbild-des-ögd" id="toc-leitbild-des-ögd" class="nav-link" data-scroll-target="#leitbild-des-ögd"><span class="header-section-number">2.4</span> Leitbild des ÖGD</a></li>
+  <li><a href="#daten-des-ögd-für-taten" id="toc-daten-des-ögd-für-taten" class="nav-link" data-scroll-target="#daten-des-ögd-für-taten"><span class="header-section-number">2.5</span> Daten des ÖGD für Taten</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Grundlagen</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Der Öffentliche Gesundheitsdienst (ÖGD) erfüllt als zentraler Akteur der Sorge um die Gesundheit der Bevölkerung eine Vielzahl unterschiedlicher Aufgaben. Der ÖGD fördert und schötzt die Gesundheit der Bevölkerung. Der ÖGD arbeitet partnerschaftlich mit vielen Akteuren zusammen, übernimmt öffentliche Verantwortung und verbindet Theorie und Praxis. Er zeigt auf und informiert darüber was die Menschen krank macht und was sie gesund hält.</p>
+<p>Er tut dies</p>
+<ul>
+<li>mit verschiedenen Bundesbehörden;</li>
+<li>mit den Landesministerien als oberste Gesundheitsbehörden auf Ebene der Bundesländer und ggf. Landesgesundheitsämter;</li>
+<li>auf kommunaler Ebene mit den Gesundheitsämtern vor Ort.</li>
+</ul>
+<p>Er ist staatlich bzw. kommunal organisiert.In den Bereichen Gesundheitsschutz, Prävention, Gesundheitsförderung und subsidiäre Individualmedizin ist der ÖGD für die Gesundheit jedes einzelnen und aller Menschen in einem umschriebenen Gebiet zuständig und engagiert sich orientiert an den Bedürfnissen der Menschen.</p>
+<p>Gemeinsam mit der ambulanten und stationären individualmedizinischen Versorgung bildet der ÖGD die Basis des Gesundheitswesens. Er leistet vorrangig bevölkerungsmedizinisch und epidemiologisch einen entscheidenden Beitrag zur gesundheitlichen Versorgung jedes Einzelnen und der gesamten Bevölkerung in der Bundesrepublik Deutschland.</p>
+<p>Die Tätigkeiten und die Verantwortlichkeiten des ÖGD zum Schutz, zur Bewahrung und zur Förderung der Gesundheit sind durch unterschiedliche Rechtsnormen, z.B. Bundes- und Ländergesetze, determiniert. Diese festgelegten Aufgaben erfüllt der ÖGD, dem Prinzip des Vorbehalts des Gesetzes folgend, nicht ohne gesetzliche Ermächtigung (s. Kapitel “06. Rechtsnormen”)</p>
+<section id="tätigkeiten-und-ziele-des-ögd" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="tätigkeiten-und-ziele-des-ögd"><span class="header-section-number">2.1</span> Tätigkeiten und Ziele des ÖGD</h2>
+<p>Die <a href="https://www.gesetze-im-internet.de/b_o/BJNR018570961.html" title="Bundesärzteordnung">Bundesärzteordnung</a> (BÄO) ist die rechtliche Grundlage ärztlichen Handelns. Sie legt in Paragraph 1, Absatz 1 fest:</p>
+<blockquote class="blockquote">
+<p>“Der Arzt dient der Gesundheit des einzelnen Menschen und des gesamten Volkes” <a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+</blockquote>
+<p>Während arztliches Personal in der ambulanten und stationären Medizin überwiegend individualmedizinisch tätig ist, erfüllt im ÖGD tätiges arztliches Personal in erster Linie bevölkerungsmedizinische Aufgaben. Dabei hat der ÖGD originäre, komplementäre und subsidiäre Aufgaben. Die originären Aufgaben obliegen ausschließlich dem ÖGD, die komplementären Aufgaben werden anteilig und gleichberechtigt mit anderen Akteuren wahrgenommen, die subsidiären Aufgaben werden ersatzweise oder unterstützend vom ÖGD durchgeführt.</p>
+<p>Ziel des ÖGD ist es, die <strong>Gesundheit</strong> aller zu <strong>schützen</strong>, zu <strong>bewahren</strong>, zu <strong>verbessern</strong> und die gesundheitliche Chancengleichheit zu erhöhen.</p>
+<section id="bevölkerungsmedizinische-tätigkeit" class="level3" data-number="2.1.1">
+<h3 data-number="2.1.1" class="anchored" data-anchor-id="bevölkerungsmedizinische-tätigkeit"><span class="header-section-number">2.1.1</span> Bevölkerungsmedizinische Tätigkeit</h3>
+<p>Als Garant für den Gesundheitsschutz der Bevölkerung erfüllt der ÖGD bevölkerungs- und individualmedizinische wie auch ordnungsbehördliche Aufgaben. Er überwacht kontinuierlich, systematisch und epidemiologisch Verdachts-, Erkrankungs- und Todesfälle nach dem Infektionsschutzgesetz (IfSG) meldepflichtiger Infektionskrankheiten und Erregernachweise. Ebenso überwacht er kontinuierlich und systematisch die Trink- und Badewasserqualität.</p>
+<p>Er initiiert präventive und rehabilitative Maßnahmen und überwacht erforderliche Hygiene- und Infektionsschutzsmaßnahmen, um Infektionsketten zu unterbrechen und die Weiterverbreitung von Erkrankungen zu verhindern. Der ÖGD berät und informiert die Bevölkerung unabhängig, frühzeitig und fachlich fundiert, z.B. zu Infektionserkrankungen und zur Impfprävention. Zur Prävention nosokomialer Infektionen überwacht und berät der ÖGD z.B. Krankenhäuser, ärztliche Praxen und andere medizinische Einrichtungen infektionshygienisch hinsichtlich der Einhaltung rechtlicher und technischer Erfordernisse. Er berät unter anderem zum Hygienemanagement von Patientinnen und Patienten mit multiresistenten Erregern sowie zum Einsatz von Antibiotika.</p>
+<p>Weitere wesentliche Aufgaben des ÖGD sind:</p>
+<ul>
+<li>die Kommunalhygiene</li>
+<li>der gesundheitliche Umweltschutz</li>
+<li>die Umweltmedizin</li>
+<li>die Beratung im Sinne eines gesundheitsbewussten Lebensstils.</li>
+</ul>
+<p>In allen biologischen, chemischen oder nuklearen Schadenslagen ist der ÖGD Teil des Krisenmanagements.</p>
+</section>
+<section id="subsidiär-individualmedizinische-tätigkeit" class="level3" data-number="2.1.2">
+<h3 data-number="2.1.2" class="anchored" data-anchor-id="subsidiär-individualmedizinische-tätigkeit"><span class="header-section-number">2.1.2</span> Subsidiär individualmedizinische Tätigkeit</h3>
+<p>Neben dem gesetzlich festgelegten Gesundheitsschutz mit der Erkennung, Verhütung und Bekämpfung meldepflichtiger übertragbarer Krankheiten nimmt der ÖGD im Rahmen der kommunalen Gesundheitsfürsorge subsidiär sozialkompensatorisch die gesundheitliche Versorgung von Menschen wahr.</p>
+<p>Das Subsidiaritätsprinzip besagt, dass Verantwortung möglichst der niedrigsten Entscheidungsebene zugewiesen werden soll, um größtmögliche Selbstbestimmung zu erreichen. (Höhere) staatliche Institutionen sollen also nur dann (aber auch immer dann) regulativ eingreifen, wenn die Möglichkeiten des Einzelnen, einer kleineren Gruppe oder niedrigeren Hierarchie-Ebene allein nicht ausreichen, eine bestimmte Aufgabe zu lösen<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p>Subsidiarität ist die Aufgabe von Staat und Gesellschaft, um die Grundvoraussetzungen für eine freie, selbstbestimmte und von staatlicher Hilfe weitgehend unabhängige Lebensgestaltung zu schaffen. Subsidiarität ist somit als Grundsatz des hilfreichen Beistandes zu sehen, mit Förderung und Stärkung der Selbsthilfe und Orientierung an den Interessen der Betroffenen. Sie betont als gesellschaftspolitische Regel die Eigenverantwortung des Menschen gegenüber der gesellschaftlichen Verantwortung, der Staat darf und sollte nur dann eintreten, wenn die Kräfte des eigenverantwortlichen Individuums nicht ausreichen. Bei der Erfüllung sozialstaatlicher Aufgaben räumt das Prinzip der Subsidiarität freien Trägern einen bedingten Vorrang gegenüber staatlichen Akteuren ein.</p>
+<p>Das heißt, Bevölkerungsgruppen, die keinen oder nur einen erschwerten Zugang zur ambulanten oder stationären Krankenversorgung haben, werden durch den ÖGD individualmedizinisch versorgt.</p>
+<p>In dieses Aufgabenspektrum fallen z.B.:</p>
+<ul>
+<li>Beratungsstellen für eine niedrigschwellige Beratung und Diagnostik zu HIV und anderen sexuell und durch Blut übertragenen Infektionen (STI),</li>
+<li>Beratungsstellen für Menschen mit Behinderung, chronischen Erkrankungen und von Behinderung bedrohter Personen und deren Angehörigen,</li>
+<li>Kinder- und Jugendgesundheitsdienste;</li>
+<li>Sozialpsychiatrischen Dienste.</li>
+</ul>
+<p>Bei Erkrankung oder in besonderen gesundheitlichen Lagen mit medizinischem Versorgungsbedarf, z.B. bei einer Schwangerschaft, werden Personen beim Zugang zu adäquater gesundheitlicher Versorgung und bei der Integration in die bestehenden sozialen Sicherungssysteme unterstützt.</p>
+<p>Auch unterstützt der ÖGD Menschen mit Behinderung, mit chronischen Erkrankungen oder chronisch kranke, behinderte oder von Behinderung bedrohte Personen bei der Beantragung von Leistungen nach dem Sozialgesetzbuch (SGB), Familien ohne umfassenden Anspruch auf Gesundheitsleistungen bei der frühzeitigen Versorgung der Kinder mit Hilfsmitteln, wie z.B. einer Brille für das Einschulungskind einer geflüchteten Familie mit noch ungeklärtem Aufenthaltsstatus, oder psychisch kranke Menschen bei der Wohnungssuche.</p>
+</section>
+<section id="sozialmedizinische-tätigkeit" class="level3" data-number="2.1.3">
+<h3 data-number="2.1.3" class="anchored" data-anchor-id="sozialmedizinische-tätigkeit"><span class="header-section-number">2.1.3</span> Sozialmedizinische Tätigkeit</h3>
+<p>Aufgabe des kommunalen ÖGD ist die Erstellung amtsärztlicher Gutachten, Stellungnahmen und Zeugnisse für z.B. Sozialleistungsträger, Gerichte und andere öffentliche Auftraggeber. Er hilft bei bestimmten Fragestellungen wie z.B. zur Notwendigkeit und Angemessenheit medizinischer Behandlungen und Hilfen, zur Dienstfähigkeit von verbeamteten Personen oder zur Verhandlungsfähigkeit vor Gericht etc.</p>
+</section>
+<section id="gesundheitsfördernde-tätigkeit" class="level3" data-number="2.1.4">
+<h3 data-number="2.1.4" class="anchored" data-anchor-id="gesundheitsfördernde-tätigkeit"><span class="header-section-number">2.1.4</span> Gesundheitsfördernde Tätigkeit</h3>
+<p>Mit dem Ziel, das psychische, physische und soziale Wohlbefinden und die Gesundheit der Bevölkerung zu schützen, zu erhalten und zu fördern, beobachten und beurteilen kommunale Gesundheitsämter die gesundheitlichen Belange der Bevölkerung. Der ÖGD ermittelt und erfasst soweit möglich den Gesundheitszustand der gesamten Bevölkerung oder bestimmter Bevölkerungsgruppen, um drohende Gefahren festzustellen und zu beseitigen oder auf deren Beseitigung hinzuwirken. Dazu gehört auch die fachliche Beratung politischer Gremien und Träger öffentlicher Aufgaben zu gesundheitlichen Fragen. z.B. zur medizinischen Versorgung und zu Planungs- und Gestaltungsaufgaben in der Gesundheitsförderung.</p>
+<p>Der ÖGD übernimmt planerische und koordinierende Funktionen im Bereich der Gesundheitsförderung, der Prävention und der medizinischen Versorgung sowie der öffentlichen Hygiene. Er bringt seine moderierenden und kommunikativen Kompetenzen u.a. ein</p>
+<ul>
+<li>in Gesundheitskonferenzen</li>
+<li>in Netzwerken, die sich sektorenübergreifend für die Prävention von Infektionen mit multiresistenten Erregern (MRE) engagieren</li>
+<li>bei der kommunalen Planung von Gesundheitsförderung und Prävention</li>
+<li>bei der gerechten Verteilung medizinisch-pflegerischer Versorgungsangebote.</li>
+</ul>
+<p>Der ÖGD strebt damit an, das Prinzip Gesundheit in allen Politikfeldern (“health in all policies”) in die Gremien der jeweiligen Handlungsebenen hineinzutragen, damit bei allen politischen Entscheidungen Gesundheitsaspekte mitberücksichtigt werden.</p>
+</section>
+</section>
+<section id="besonderheiten-des-ögd" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="besonderheiten-des-ögd"><span class="header-section-number">2.2</span> Besonderheiten des ÖGD</h2>
+<p>Der ÖGD erfüllt seine Aufgaben neutral und gemeinwohlorientiert, im Sinne der Daseinsvorsorge, interdisziplinär und multiprofessionell.</p>
+<section id="neutral-und-gemeinwohlorientiert" class="level3" data-number="2.2.1">
+<h3 data-number="2.2.1" class="anchored" data-anchor-id="neutral-und-gemeinwohlorientiert"><span class="header-section-number">2.2.1</span> Neutral und gemeinwohlorientiert</h3>
+<p>Der Fokus der Tätigkeit des ÖGD liegt auf dem Gemeinwohl mit Konzentration auf fachlich prioritäre Aufgaben. Alle Mitarbeitenden des ÖGD sollen unvoreingenommen und ohne persönliche ökonomische Interessentätig sein. Aufgrund dieser Unabhängigkeit respektieren viele Akteure desGesundheitswesens den ÖGD als kompetente neutrale Instanz und wichtigeQuelle unabhängiger Daten und Informationen.</p>
+<p>Dieses ist insbesondere vor dem Hintergrund des Missbrauchs des ÖGD als Instrument der Rassenpolitik während der Zeit des Nationalsozialismus inDeutschland eine bedeutsame und verpflichtende Entwicklung heute und in der Zukunft.</p>
+</section>
+<section id="im-sinne-der-daseinsvorsorge" class="level3" data-number="2.2.2">
+<h3 data-number="2.2.2" class="anchored" data-anchor-id="im-sinne-der-daseinsvorsorge"><span class="header-section-number">2.2.2</span> Im Sinne der Daseinsvorsorge</h3>
+<p>Die öffentliche Daseinsvorsorge sichert der Bevölkerung den Zugang zu existentiell notwendigen Gütern und Leistungen. Dazu gehören z.B. die Versorgung mit sauberem Trinkwasser, einer Energieversorgung, die Abwasser- und Müllentsorgung, der öffentliche Personennahverkehr, der Zugang zu Bildung und Gesundheit sowie die öffentliche Sicherheit. Die öffentliche Daseinsvorsorge dient der grundlegenden Versorgung der Bevölkerung und der Existenzsicherung.</p>
+<p>Historisch wurde von der Daseins Fürsorge gesprochen. Die öffentliche Fürsorge im Sinne des Grundgesetzes Artikel 74 Absatz 1 Nr. 7 “die öffentliche Fürsorge (ohne das Heimrecht)” fasst die Soziale Sicherung in einem Gemeinwesen mit den Sozialversicherungen und den von allen Versicherten gemeinsam getragenen Risiken und die gesetzlich geregelte bedarfsorientierte Sozialhilfe für hilfebedürftige Personen<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> zusammen.</p>
+<p>Vor dem Hintergrund zunehmender gesellschaftlicher und gesundheitlicher Ungleichheiten sollte wieder verstärkt die Frage gestellt werden, ob der Staat wieder stärker fürsorglich im Sinne einer gemeinnützigen fürsorglichen Wohlfahrtspflege tätig sein sollte.</p>
+</section>
+<section id="multiprofessionell" class="level3" data-number="2.2.3">
+<h3 data-number="2.2.3" class="anchored" data-anchor-id="multiprofessionell"><span class="header-section-number">2.2.3</span> Multiprofessionell</h3>
+<p>Der ÖGD erfüllt seine Aufgaben interdisziplinär und multiprofessionell. Zu den im ÖGD tätigen Berufsgruppen zählen u.a.: - ärztliches Personal - Apothekerinnen und Apotheker - Beauftragte des Kinderschutzes im ÖGD - Hygienebeauftragte - Hygienekontroleurinnen und Hygienekontrolleure - Lebensmittelkontrolleurinnen und -kontrolleure - Psychologisch und psychotherapeutisch tätiges Personal - Rechtsberaterinnen und Rechtsberater - Sozialpädagogisch tätiges Personal - Sozialmedizinische Assistentinnen und Assistenten - Verwaltungsfachkräfte - zahnärztliches Personal und Zahn-Prophylaxekräfte</p>
+<p>sowie Vertreterinnen und Vertreter weiterer Gesundheits- und Sozialberufe.</p>
+<p>Für das Berichtsjahr 2023 wurde erstmals ein regionales Gesundheitspersonalmonitoring geschaffen. Detaillierte Daten und Indikatoren mit Regionalkarten zum Personal im Öffentlichen Gesundheitsdienst im Rahmen des regionalen Gesundheitspersonalmonitorings sind ab Berichtsjahr 2023 im Informationssystem der Gesundheitsberichterstattung des Bundes (www.gbe-bund.de) abrufbar.</p>
+<p>Der ÖGD arbeitet partnerschaftlich mit vielen Akteuren aus anderen Fachdisziplinen und Sektoren (z.B. Umweltbehörden, Stadtplanung) inter- und transdisziplinär zusammen.</p>
+</section>
+</section>
+<section id="finanzierung-des-ögd" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="finanzierung-des-ögd"><span class="header-section-number">2.3</span> Finanzierung des ÖGD</h2>
+<p>Der ÖGD wird überwiegend aus steuerfinanzierten öffentlichen Geldern finanziert. Der ÖGD ist nicht Teil der Selbstverwaltung von gesetzlich Krankenversicherten und Beitragzahlenden.</p>
+<p>Der Bund trägt die Kosten für die Bundesinstitute und Bundesbehörden, die Aufgaben des ÖGD wahrnehmen, und unterstützt Forschungsvorhaben auf dem Gebiet des Öffentlichen Gesundheitswesens.</p>
+<p>Die kommunalen Gesundheitsämter werden von den Ländern und Kommunen finanziert. Darüber hinaus kann sich der ÖGD durch Gebühren teilweise refinanzieren.</p>
+<p>Als Reaktion auf Herausforderungen wie die COVID-19-Pandemie entstand der Pakt für den Öffentlichen Gesundheitsdienst als Sonderprogramm: Für den Zeitraum 2021–2026 stellten Bund und Europäische Union insgesamt 4 Milliarden Euro zur Verfügung.</p>
+<p>Aktuell ist eine systematische Ermittlung der zur Finanzierung des ÖGD entstehenden Kosten, differenziert nach den Kostenträgern Bund, Ländern und Kommunen, auf Basis der publizierten Daten der Gesundheitsausgabenrechnung und Gesundheitskostenrechnung des Statistischen Bundesamtes nicht möglich. In dem 1998 vom Statistischen Bundesamt herausgegebenen Gesundheitsbericht für Deutschland wird für die alten Bundesländer für das Jahr 1994 ein Anteil von etwa einem Prozent der gesamten Gesundheitsausgaben für Ausgaben für den ÖGD benannt. Bei deutlich geringerem Anstieg im Vergleich zu den gesamten Gesundheitsausgaben ist der Anteil für Ausgaben für den ÖGD in den Jahren 1978 bis 1994 sogar von 1,3 Prozent auf 1 Prozent gesunken. Aus der Respektive der Entwicklung in den letzten zwanzig Jahren wird der Anteil für Ausgaben für den ÖGD an den gesamten Gesundheitsausgaben vermutlich deutlich unter einem Prozent liegen (REF: Statistisches Bundesamt 2013, Bundesministerium für Gesundheit 2013).</p>
+</section>
+<section id="leitbild-des-ögd" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="leitbild-des-ögd"><span class="header-section-number">2.4</span> Leitbild des ÖGD</h2>
+<p>Die 89. <a href="https://www.gmkonline.de/" title="Gesundheitsministerkonferenz">Gesundheitsministerkonferenz</a> (GMK) betonte 2016 in ihrem Grundsatzbeschluss die unverzichtbare Rolle des ÖGD im Gesundheitswesen, ausgehend vom Gesundheitsschutz, der Prävention und Gesundheitsförderung bis hin zur Gesundheitsversorgung. Diese Rolle sollte dabei allen politischen Ebenen und den Akteuren der Selbstverwaltung im Gesundheitswesen stärker präsent werden. Auch stellte die GMK fest, dass die Bezeichnung des ÖGD als „dritte Säule des Gesundheitswesens” neben der ambulanten und der stationären Versorgung die aktuellen bevölkerungsmedizinischen Herausforderungen des ÖGD nicht annähernd umfassend darstellte<span class="approved-insertion" data-user="20" data-username="ptinnemann" data-date="26166830"> <span class="citation">(Gesundheitsministerkonferenz, 2018)</span></span>.</p>
+<p>Um die Perspektiven für den ÖGD neu zu bestimmen und den ÖGD zu stärken, regte die GMK an, die öffentliche Wahrnehmung des OGD durch ein modernes Leitbild zu verbessern und initiierte, dass alle Träger des ÖGD und für den ÖGD engagierte Verbände und Institutionen sich in einem Prozess einbrachten, um gemeinsam ein modernes Leitbild für den ÖGD zu entwickeln.</p>
+<p>Um die Tätigkeit des ÖGD auch zukünftig effektiv und effizient gestalten zu können, wies die GMK 2017 die Arbeitsgemeinschaft der Obersten Landesgesundheitsbehörden (AOLG) an: Der weitere Erfahrungsaustausch der Länder und der kommunalen Träger des ÖGD soll stetig über Beispiele guter Praxis stetig gefördert werden. Sie beauftragte zudem eine länderoffene Arbeitsgruppe ÖGD, einen von den Ländern vorbereiteten Leitbildentwurf redaktionell zu bearbeiten und einen konkreten Konsultations- und Transferprozess mit dem ÖGD und den Verbänden zu organisieren.</p>
+<p>Insbesondere Vertreterinnen und Vertretern kommunaler Gesundheitsämter erstellten ein Arbeitspapier, das sie dem AOLG und der GMK im März 2018 vorlegten und diese dazu berieten. Nach Abschluss der 91. GMK im März 2018 wurde als einstimmiger Beschluss der Ministerinnen und Minister sowie der Senatorinnen und Senatoren für Gesundheit der Länder das „Leitbild eines modernen Öffentlichen Gesundheitsdienstes - Zuständigkeiten. Ziele. Zukunft.” vorgestellt<span class="approved-insertion" data-user="20" data-username="ptinnemann" data-date="26166830"> <span class="citation">(Gesundheitsministerkonferenz, 2018)</span></span>. Dieses formuliert folgende Kernaussagen:</p>
+<p>Der Öffentliche Gesundheitsdienst</p>
+<ol type="1">
+<li>Hat die öffentliche Verantwortung für die Gesundheit der Bevölkerung</li>
+<li>Ist integraler Baustein des modernen Sozialstaats</li>
+<li>Ist bürgernah und eingebunden in kommunale Strukturen</li>
+<li>Orientiert sich an lokalen und globalen Herausforderungen</li>
+<li>Ist gemeinwohlorientiert, ohne kommerzielle Interessen</li>
+<li>Hat als Kernaufgaben Gesundheitsschutz, Gesundheitsförderung,Beratung und Information sowie Steuerung und Koordination</li>
+<li>Nimmt hoheitliche Aufgaben wahr und arbeitet sozialkompensatorisch, planerisch und gestalterisch, um gesundheitliche Chancengleichheit und bestmögliche Gesundheit für alle zu ermöglichen (Public Health)</li>
+<li>Basiert auf medizinischen, insbesondere fachärztlichen, und sozial- sowie gesundheitswissenschaftlichen Qualifikationen</li>
+<li>Arbeitet wissenschaftsbasiert und vernetzt</li>
+<li>Ist ethisch reflektiert in Respekt vor der Würde des einzelnen Menschen</li>
+</ol>
+</section>
+<section id="daten-des-ögd-für-taten" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="daten-des-ögd-für-taten"><span class="header-section-number">2.5</span> Daten des ÖGD für Taten</h2>
+<p>Der ÖGD bietet die Möglichkeit des bundes- und landesweiten fachlichen und datenbasierten Informationsaustausches. So werden z.B. in den jährlich in allen Bundesländern durchgeführten Schuleingangsuntersuchungen Gesundheitsdaten und Daten zum Gesundheits- und Risikoverhalten erhoben. Diese Schuleingangsuntersuchung ist die einzige vollständige Untersuchung eines gesamten Jahrgangs, die jedes Jahr den gesamten gesellschaftlichen Querschnitt einer Altersstufe im Kindesalter abbildet. Die standardisiert regional erhobenen Daten werden an die zentralen Landesstellen weitergeleitet und ermöglichen als Datenpool wissenschaftliche Auswertungen.</p>
+<p>Aus Sicht der Gesundheitsämter hat sich die kommunale Gesundheitsberichterstattung als Planungsgrundlage für eine effektive und zielgerichtete Ausrichtung der Angebote des ÖGD bewährt.</p>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Bundesärzteördnung 2019<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Quelle: https://de.wiktionary.org/wiki/Subsidiarit%C3%A4t; https://de.wikipedia.org/wiki/Subsidiarit%C3%A4t<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>https://de.wikipedia.org/wiki/Sozialhilfe<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../index.html" class="pagination-link" aria-label="Home">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Home</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../content/02_zahlen.html" class="pagination-link" aria-label="Der ÖGD in Zahlen">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Der ÖGD in Zahlen</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Das Lehrbuch für die Öffentliche Gesundheit</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="about.qmd">Impressum</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
